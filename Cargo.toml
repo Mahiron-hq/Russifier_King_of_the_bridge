@@ -13,7 +13,7 @@ repository = "https://github.com/Mahiron-hq/Russifier_King_of_the_bridge"
 [workspace.dependencies]
 anyhow = "1.0.104"
 clap = { version = "4.6.7", features = ["derive"] }
-eframe = { version = "0.37.0", default-features = false, features = ["accesskit", "default_fonts", "glow", "links"] }
+eframe = { version = "0.38.0", default-features = false, features = ["accesskit", "default_fonts", "glow", "links"] }
 egui = "0.37.0"
 egui_kittest = { version = "0.37.0", features = ["snapshot", "wgpu", "eframe"] }
 hex = { version = "0.4.3", features = ["serde"] }
