@@ -14,14 +14,14 @@
 <p align="center">
 <a href="https://github.com/Mahiron-hq/Russifier_King_of_the_bridge/releases/latest"><img src="https://img.shields.io/github/v/release/Mahiron-hq/Russifier_King_of_the_bridge?style=flat-square" alt="Release"></a>
 <a href="https://github.com/Mahiron-hq/Russifier_King_of_the_bridge/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Mahiron-hq/Russifier_King_of_the_bridge/ci.yml?branch=main&style=flat-square&label=CI" alt="CI"></a>
-<a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-green?style=flat-square" alt="License"></a>
-<a href="#установка"><img src="https://img.shields.io/badge/platform-Windows%20%7C%20Steam-555?style=flat-square" alt="Platform"></a>
-<a href="https://www.rust-lang.org"><img src="https://img.shields.io/badge/Rust-1.95-orange?style=flat-square" alt="Rust"></a>
-<a href="#статус"><img src="https://img.shields.io/badge/status-beta-yellow?style=flat-square" alt="Status"></a>
+<a href="LICENSE"><img src="assets/badges/license.svg" alt="License"></a>
+<a href="#установка"><img src="assets/badges/platform.svg" alt="Platform"></a>
+<a href="https://www.rust-lang.org"><img src="assets/badges/rust.svg" alt="Rust"></a>
+<a href="#статус"><img src="assets/badges/status.svg" alt="Status"></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/Mahiron-hq/Russifier_King_of_the_bridge/releases/latest"><img src="https://img.shields.io/badge/Download-latest-blue?style=for-the-badge" alt="Download"></a>
+<a href="https://github.com/Mahiron-hq/Russifier_King_of_the_bridge/releases/latest"><img src="assets/badges/download.svg" alt="Download"></a>
 </p>
 
 <p align="center">
