@@ -1,26 +1,38 @@
 <div align="center">
 
+<a href="installer/assets/icon.png"><img src="installer/assets/icon.png" width="96" alt="Иконка русификатора"></a>
+
 # Русификатор King of the Bridge
 
-**Русский перевод игры King of the Bridge: тексты, диалоги тролля, книга правил, достижения и шрифт с кириллицей в одном установщике**
+---
 
-[![Release](https://img.shields.io/github/v/release/Mahiron-hq/Russifier_King_of_the_bridge?include_prereleases&style=flat-square&label=release)](https://github.com/Mahiron-hq/Russifier_King_of_the_bridge/releases)
-[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-green?style=flat-square)](LICENSE)
-[![Status](https://img.shields.io/badge/status-beta-yellow?style=flat-square)](#статус)
-[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Steam-0078D4?style=flat-square&logo=windows&logoColor=white)](#установка)
-[![Rust 1.95](https://img.shields.io/badge/rust-1.95-orange?style=flat-square)](Cargo.toml)
+<p align="center">
+<b>Русский перевод игры King of the Bridge: тексты, диалоги тролля, книга правил, достижения и шрифт с кириллицей в одном установщике</b><br>
+<b>Russian translation of King of the Bridge: texts, troll dialogue, rulebook, achievements and a Cyrillic font in one installer</b>
+</p>
+
+<p align="center">
+<a href="https://github.com/Mahiron-hq/Russifier_King_of_the_bridge/releases/latest"><img src="https://img.shields.io/github/v/release/Mahiron-hq/Russifier_King_of_the_bridge?style=flat-square" alt="Release"></a>
+<a href="https://github.com/Mahiron-hq/Russifier_King_of_the_bridge/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Mahiron-hq/Russifier_King_of_the_bridge/ci.yml?branch=main&style=flat-square&label=CI" alt="CI"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-green?style=flat-square" alt="License"></a>
+<a href="#установка"><img src="https://img.shields.io/badge/platform-Windows%20%7C%20Steam-555?style=flat-square" alt="Platform"></a>
+<a href="https://www.rust-lang.org"><img src="https://img.shields.io/badge/Rust-1.95-orange?style=flat-square" alt="Rust"></a>
+<a href="#статус"><img src="https://img.shields.io/badge/status-beta-yellow?style=flat-square" alt="Status"></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/Mahiron-hq/Russifier_King_of_the_bridge/releases/latest"><img src="https://img.shields.io/badge/Download-latest-blue?style=for-the-badge" alt="Download"></a>
+</p>
+
+<p align="center">
+<b><a href="#русский">Русский</a></b> · <b><a href="#english">English</a></b>
+</p>
 
 </div>
 
-| | |
-|---|---|
-| Платформа | Windows (Steam) |
-| Лицензия | CC BY-NC-SA 4.0 |
-| Статус | бета |
-| Скачать | [Releases](https://github.com/Mahiron-hq/Russifier_King_of_the_bridge/releases/latest) |
-| Язык | русский |
-
 ---
+
+## Русский
 
 Русификатор для игры [King of the Bridge](https://store.steampowered.com/app/2523120/) от игрока
 **lion.burmistrov, он же Lev Burmistrov (он же ваш Mahiron-hq)**.
@@ -28,29 +40,18 @@
 Русский язык встраивается в систему локализации самой игры и появляется в настройках третьим, рядом с
 английским и нидерландским. Переключать его можно в любой момент, как и на родные языки игры. Установщик
 проверяет версию игры, сохраняет оригиналы изменённых файлов и одной кнопкой возвращает всё как было.
+История изменений: [CHANGELOG.md](CHANGELOG.md).
 
-<div align="center">
+### Содержание
 
-<table>
-  <tr>
-    <td><img src="docs/screenshots/installer-start.png" alt="Первая страница установщика: установить или удалить русификатор" width="380"></td>
-    <td><img src="docs/screenshots/installer-license.png" alt="Лицензионное соглашение" width="380"></td>
-  </tr>
-  <tr>
-    <td><img src="docs/screenshots/installer-folder.png" alt="Выбор папки игры, игра найдена в Steam" width="380"></td>
-    <td><img src="docs/screenshots/installer-done.png" alt="Установка завершена" width="380"></td>
-  </tr>
-  <tr>
-    <td><img src="docs/screenshots/game-troll.png" alt="Диалог с троллем на русском" width="380"></td>
-    <td><img src="docs/screenshots/game-rulebook.png" alt="Страница книги правил на русском" width="380"></td>
-  </tr>
-  <tr>
-    <td><img src="docs/screenshots/game-settings.png" alt="Русский язык в настройках игры" width="380"></td>
-    <td><img src="docs/screenshots/game-ending.png" alt="Финальные титры" width="380"></td>
-  </tr>
-</table>
-
-</div>
+- [Статус](#статус)
+- [Что переведено](#что-переведено)
+- [Возможности установщика](#возможности-установщика)
+- [Установка](#установка)
+- [Как это устроено](#как-это-устроено)
+- [Обратная связь и ошибки](#обратная-связь-и-ошибки)
+- [Конфиденциальность](#конфиденциальность)
+- [Отказ от ответственности](#отказ-от-ответственности)
 
 ### Статус
 
@@ -69,6 +70,9 @@
 - **Шрифт:** пиксельный шрифт игры с кириллицей, многоточием, кавычками-ёлочками и тире. Строки, которые
   не помещаются, уменьшаются, а не переносятся.
 
+<a href="docs/screenshots/game-troll.webp"><img src="docs/screenshots/game-troll.webp" width="380" alt="Диалог с троллем на русском"></a> <a href="docs/screenshots/game-rulebook.webp"><img src="docs/screenshots/game-rulebook.webp" width="380" alt="Страница книги правил на русском"></a>
+<a href="docs/screenshots/game-settings.webp"><img src="docs/screenshots/game-settings.webp" width="380" alt="Русский язык в настройках игры"></a> <a href="docs/screenshots/game-ending.webp"><img src="docs/screenshots/game-ending.webp" width="380" alt="Финальные титры"></a>
+
 Все переводы собраны в одном файле: [docs/ПЕРЕВОД.md](docs/ПЕРЕВОД.md). Там же указано, что оставлено на
 английском и почему.
 
@@ -84,6 +88,9 @@
 - **Сразу выбирает русский язык** в настройках игры, отдельно ничего включать не нужно.
 - **Удаление возвращает игру к оригиналу** язык в настройках также переключает на английский.
 - **Работает без интернета** и ничего никуда не отправляет.
+
+<a href="docs/screenshots/installer-start.webp"><img src="docs/screenshots/installer-start.webp" width="380" alt="Первая страница установщика: установить или удалить русификатор"></a> <a href="docs/screenshots/installer-license.webp"><img src="docs/screenshots/installer-license.webp" width="380" alt="Лицензионное соглашение"></a>
+<a href="docs/screenshots/installer-folder.webp"><img src="docs/screenshots/installer-folder.webp" width="380" alt="Выбор папки игры, игра найдена в Steam"></a> <a href="docs/screenshots/installer-done.webp"><img src="docs/screenshots/installer-done.webp" width="380" alt="Установка завершена"></a>
 
 ### Установка
 
@@ -178,18 +185,196 @@
 [issue](https://github.com/Mahiron-hq/Russifier_King_of_the_bridge/issues). Я с радостью прочитаю ваши
 сообщения и внесу изменения.
 
-### Лицензия
+### Конфиденциальность
 
-Русификатор распространяется на условиях
-**[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](LICENSE)** (CC BY-NC-SA 4.0).
-Его можно бесплатно распространять и изменять с указанием автора и на условиях этой же лицензии,
-продавать нельзя. Альфа-версии 0.1–0.3 остаются под лицензией Apache 2.0, их код хранится в ветке
-[`alpha`](https://github.com/Mahiron-hq/Russifier_King_of_the_bridge/tree/alpha).
+Установщик работает без интернета и ничего никуда не отправляет. Он меняет только файлы в папке игры из
+таблицы выше и хранит оригиналы в `RussianMod_backup`.
 
-GitHub показывает эту лицензию как «Other»: он не распознаёт лицензии Creative Commons с запретом коммерческого использования.
+### Отказ от ответственности
 
 Русификатор неофициальный и не связан с разработчиком игры. Игра King of the Bridge, её оригинальные
-тексты и графика принадлежат их правообладателям. Шрифты и библиотеки распространяются на условиях их
-авторов, список приведён в [NOTICE](NOTICE).
+тексты и графика принадлежат их правообладателям.
 
-Copyright © 2026 Lev Burmistrov (Mahiron-hq)
+---
+
+## English
+
+A Russian translation of [King of the Bridge](https://store.steampowered.com/app/2523120/) by the player
+**lion.burmistrov, also known as Lev Burmistrov (also known as your Mahiron-hq)**.
+
+Russian is built into the game's own localization system and shows up third in the settings, next to
+English and Dutch. You can switch to it at any time, just like to the game's own languages. The installer
+checks the game version, keeps the originals of the changed files and restores everything with one button.
+Changes: [CHANGELOG.md](CHANGELOG.md).
+
+### Contents
+
+- [Status](#status)
+- [What is translated](#what-is-translated)
+- [Installer features](#installer-features)
+- [Installation](#installation)
+- [How it works](#how-it-works)
+- [Feedback and bugs](#feedback-and-bugs)
+- [Privacy](#privacy)
+- [Disclaimer](#disclaimer)
+
+### Status
+
+**Beta 0.1.** The translation is complete: texts, dialogue, the rulebook with its table of contents, the
+hand-drawn lettering on the pages and the achievements. It is a beta because the translation moved from a
+BepInEx plugin to its own installer, and this way of installing is still young. If something goes wrong,
+write to me, the links are [below](#feedback-and-bugs).
+
+### What is translated
+
+- **All game texts:** the troll's dialogue, menus and settings, hints, rule violations, the final cards and
+  the credits.
+- **The rulebook:** all 40 pages, the secret pages, the table of contents with 33 buttons and the "OR" sign
+  on the bridge. Hand-drawn lettering is redrawn by hand.
+- **Achievements:** names and descriptions inside the game.
+- **Font:** the game's pixel font with Cyrillic, an ellipsis, guillemets and dashes. Lines that do not fit
+  are scaled down, not wrapped.
+
+<a href="docs/screenshots/game-troll.webp"><img src="docs/screenshots/game-troll.webp" width="380" alt="Troll dialogue in Russian"></a> <a href="docs/screenshots/game-rulebook.webp"><img src="docs/screenshots/game-rulebook.webp" width="380" alt="A rulebook page in Russian"></a>
+<a href="docs/screenshots/game-settings.webp"><img src="docs/screenshots/game-settings.webp" width="380" alt="Russian in the game settings"></a> <a href="docs/screenshots/game-ending.webp"><img src="docs/screenshots/game-ending.webp" width="380" alt="Final credits"></a>
+
+All translations are collected in one file: [docs/ПЕРЕВОД.md](docs/ПЕРЕВОД.md) (in Russian). It also lists
+what is left in English and why.
+
+### Installer features
+
+- **Finds the game by itself** in the Steam libraries. If the game is somewhere else, you can pick the
+  folder by hand.
+- **Checks instead of hoping.** Before changing anything, the installer verifies the game files by SHA-256.
+  If Steam has updated the game and the files differ, it touches nothing and tells you so.
+- **Originals are kept** in the `RussianMod_backup` folder inside the game folder. If writing stops
+  halfway, the installer returns the game to its original state.
+- **Updates earlier versions,** including the BepInEx alpha versions: the alpha plugin is removed, and
+  BepInEx with it if it holds no other mods.
+- **Selects Russian right away** in the game settings, nothing else needs to be turned on.
+- **Removal returns the game to the original** and switches the language in the settings back to English.
+- **Works offline** and sends nothing anywhere.
+
+<a href="docs/screenshots/installer-start.webp"><img src="docs/screenshots/installer-start.webp" width="380" alt="First installer page: install or remove the translation"></a> <a href="docs/screenshots/installer-license.webp"><img src="docs/screenshots/installer-license.webp" width="380" alt="License agreement"></a>
+<a href="docs/screenshots/installer-folder.webp"><img src="docs/screenshots/installer-folder.webp" width="380" alt="Choosing the game folder, the game is found in Steam"></a> <a href="docs/screenshots/installer-done.webp"><img src="docs/screenshots/installer-done.webp" width="380" alt="Installation finished"></a>
+
+### Installation
+
+You need Windows 10 or 11 (64-bit) and King of the Bridge from Steam. Nothing else has to be installed.
+
+1. **Download the installer** `KotB_Russian_Beta_0.1.exe` from the
+   [releases](https://github.com/Mahiron-hq/Russifier_King_of_the_bridge/releases) page. Take the topmost
+   release and the `.exe` file itself, not `Source code`.
+
+2. **Close the game and run the installer.** The installer is not signed with a paid certificate, so
+   Windows may show "Windows protected your PC". Click **"More info"**, then **"Run anyway"**.
+
+3. **Choose "Установить русификатор" (Install),** accept the license agreement and check the game folder.
+   The usual Steam path:
+
+   ```
+   C:\Program Files (x86)\Steam\steamapps\common\King of the Bridge
+   ```
+
+4. **Click "Установить" (Install)** and wait for "Готово!" (Done).
+
+5. **Start the game.** Russian is already selected. You can change the language in the game: Settings →
+   Text → Language.
+
+If the installer says "Нет прав на запись" (no write access), the game is in a protected folder. Run the
+installer as administrator.
+
+A detailed guide with pictures is in the
+[Steam guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3662724406) (in Russian).
+
+#### Updating
+
+Download the new version and run it the same way as for installation: the installer replaces the old
+version by itself. It also removes the BepInEx alpha versions 0.1–0.3, there is no need to delete them by
+hand.
+
+If the game was updated in Steam and the installer says that a file matches no known version, a new
+version of the translation is needed (if there is none yet, either I have not noticed and you can remind
+me, or I am already working on it).
+
+#### Removal
+
+Run the installer and choose **"Удалить русификатор" (Remove)**. The game files return to the original,
+the `RussianMod_backup` folder is deleted and the language switches to English. Do not delete
+`RussianMod_backup` by hand while the translation is installed: it holds the originals.
+
+#### What changes in the game folder
+
+| File | What happens to it |
+|---|---|
+| `King of the Bridge_Data/StreamingAssets/aa/catalog.json` | changed: Russian is added to the catalog |
+| `King of the Bridge_Data/sharedassets0.assets` | changed: "Русский" in the language list, Cyrillic in the font |
+| `King of the Bridge_Data/Managed/Assembly-CSharp.dll` | changed: calls into `KotbRussian.dll` |
+| `King of the Bridge_Data/Managed/KotbRussian.dll` | added: declensions, line fitting, table of contents, credits line |
+| `King of the Bridge_Data/StreamingAssets/aa/StandaloneWindows64/localization-*-russian(ru)*` | added: 4 files with the Russian tables and rulebook pages |
+| `King of the Bridge_Data/StreamingAssets/ru/` | added: table of contents and bridge sprites, achievement texts |
+| `RussianMod_backup/` | added: originals of the changed files and the install record |
+
+### How it works
+
+The translation is built from the game's own files. Neither the repository nor the installer contains any
+complete game file: the installer stores only the difference between the original and the translated
+version.
+
+```
+ translations/, assets/              translations, rulebook pages, sprites, font
+   │ tools/build_mod.py (UnityPy)
+ translated copy of the game         Russian locale in Addressables, tables, textures, font
+   │ mod/KotbPatcher (Mono.Cecil)    calls into KotbRussian.dll in the game code
+   │ build-payload (Rust)
+ payload.tar                         bsdiff patches and the SHA-256 of every file
+   │ installer (Rust, egui)
+ KotB_Russian_Beta_0.1.exe           checks, backups, install and rollback
+```
+
+| What | Where | Why |
+|---|---|---|
+| `translations/ru.json` | texts | localization tables, declensions, piece genders, achievements |
+| `translations/images.json` | texts on images | what is written on each page and button, for `docs/ПЕРЕВОД.md` |
+| `assets/pages_ru` | 40 rulebook pages | translated page textures |
+| `assets/sprites_ru` | table of contents and bridge | labels of the 33 table of contents buttons and the "OR" sign |
+| `assets/fonts` | fonts | `alagard-unicode-tmp` with Cyrillic, `BubbleSans-Regular.otf` for the lettering on pages |
+| `mod/KotbRussian` | C#, netstandard2.1 | declensions, line fitting, sprite replacement, credits line |
+| `mod/KotbPatcher` | C#, Mono.Cecil | writes calls into `KotbRussian.dll` into `Assembly-CSharp.dll` |
+| `tools` | Python | builds the mod, fonts, icon, table of contents and `docs/ПЕРЕВОД.md` |
+| `patchset` | Rust | patch format, game version check, install, removal, rollback |
+| `installer` | Rust, egui | installer window in the game's style |
+| `scripts/build.ps1` | PowerShell | full build of the installer from the installed game |
+
+### Feedback and bugs
+
+If you found a mistake in the translation, cannot install it or would translate a phrase differently,
+write to me in the Telegram chat: [t.me/mahiron_hq](https://t.me/mahiron_hq), or open an
+[issue](https://github.com/Mahiron-hq/Russifier_King_of_the_bridge/issues). I will be glad to read your
+messages and make changes.
+
+### Privacy
+
+The installer works offline and sends nothing anywhere. It changes only the game files listed in the table
+above and keeps the originals in `RussianMod_backup`.
+
+### Disclaimer
+
+The translation is unofficial and not affiliated with the game's developer. King of the Bridge, its
+original texts and graphics belong to their owners.
+
+---
+
+## License / Лицензия
+
+- Русификатор / Translation: [CC BY-NC-SA 4.0](LICENSE)
+- Альфа-версии 0.1–0.3 / Alpha versions 0.1–0.3: [Apache License 2.0](https://github.com/Mahiron-hq/Russifier_King_of_the_bridge/blob/alpha/LICENSE)
+- Шрифты и библиотеки / Fonts and libraries: [NOTICE](NOTICE)
+
+---
+
+<div align="center">
+<sub>Copyright © 2026 Lev Burmistrov (Mahiron-hq)</sub>
+<br>
+<sub>Mahiron.HQ@protonmail.com | <a href="https://t.me/mahiron_hq">t.me/mahiron_hq</a></sub>
+</div>
